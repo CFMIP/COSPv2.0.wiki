@@ -15,8 +15,11 @@ This section will be expanded with examples of the testing process.
 Add meaningful comments to the source code, and modify the documentation if necessary.
 
 # Code review
-Once you are happy with the changes and documentation, and all the necessary tests have passed, you can initiate a _pull request_. If some of your changes do not pass the necessary tests, then go back and figure out why and fix the problem so that they pass the tests. Or if answers change, provide an explanation why those changes are acceptable. This will trigger discussion about your changes. A member of the PMC will act a code reviewer.
-Typically, the reviewer will suggest improvements and modifications that will lead to iterations in the modified code. Once the reviewer is satisfied, they will approve the changes and the branch will be ready for merging.
+Once you are happy with the changes and documentation, and all the necessary tests have passed, you can initiate a _pull request_. If some of your changes do not pass the necessary tests, then go back and figure out why and fix the problem so that they pass the tests.
+
+If answers change, provide a detailed explanation why the code changes modify the results. This will trigger discussion with the PMC about your changes.
+
+A member of the PMC will act a code reviewer.Typically, the reviewer will suggest improvements and modifications that will lead to iterations in the modified code. Once the reviewer is satisfied, they will approve the changes and the branch will be ready for merging.
 
 # Merge to the master branch (trunk)
 Now that your changes have been reviewed, tested, and approved, a member of the PMC will merge your code into the master branch.
