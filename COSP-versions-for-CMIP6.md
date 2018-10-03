@@ -99,10 +99,10 @@ Highlighted changes can be seen [here](https://github.com/CFMIP/COSPv1/commit/d5
 </TD>
 
 <TR><TD ALIGN="CENTER">v1.4.2</TD>
-<TD ALIGN="LEFT">Errors</TD>
-<TD ALIGN="CENTER">Limitations</TD>
-<TD ALIGN="CENTER">Diagnostics</TD>
-<TD ALIGN="CENTER">Notes</TD>
+<TD ALIGN="LEFT">Potential divide-by-zero in MODIS and CALIPSO simulators.</TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER">See details in the [pull request](https://github.com/CFMIP/COSPv1/pull/4) that fixes this bug.</TD>
+<TD ALIGN="CENTER">CMIP6 diagnostics not affected.</TD>
 </TR>
 <TR><TD ALIGN="CENTER">v1.4.3</TD>
 <TD ALIGN="LEFT">Not known.</TD>
