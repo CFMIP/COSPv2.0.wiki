@@ -1,6 +1,3 @@
-**UNDER DEVELOPMENT**
-
-
 
 The following table lists the accepted COSP versions for production of CMIP6 data. Older versions contain bugs that affect some some diagnostics or lack some capabilities, so we recommend to update to the latest version whenever possible.
 
