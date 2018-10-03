@@ -159,6 +159,12 @@ impacts a few lines of code.
 Highlighted changes can be seen [here](https://github.com/CFMIP/COSPv2.0/commit/74cde20c63ad9a77f69ee329bb25cfb3bfb0ba0e).
 </TD>
 </TR>
+<TR><TD ALIGN="CENTER">v2.0.1</TD>
+<TD ALIGN="LEFT">Not known.</TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER"></TD>
+</TR>
 <TR><TD ALIGN="CENTER">v2.1</TD>
 <TD ALIGN="LEFT">Not known.</TD>
 <TD ALIGN="CENTER"></TD>
