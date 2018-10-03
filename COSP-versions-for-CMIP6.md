@@ -122,14 +122,48 @@ Highlighted changes can be seen [here](https://github.com/CFMIP/COSPv1/commit/d5
 <TR><TD ALIGN="CENTER">v2.0</TD>
 <TD ALIGN="LEFT">Error in treatment of mixed-phase clouds in MODIS simulator.</TD>
 <TD ALIGN="CENTER">Limitations</TD>
-<TD ALIGN="CENTER">Diagnostics</TD>
-<TD ALIGN="CENTER">Notes</TD>
+<TD ALIGN="CENTER">
+MODIS simulator (fields within type
+cosp_outputs):
+
+Cloud_Fraction_Total_Mean
+Cloud_Fraction_Water_Mean
+Cloud_Fraction_Ice_Mean
+Cloud_Fraction_High_Mean
+Cloud_Fraction_Mid_Mean
+Cloud_Fraction_Low_Mean
+Optical_Thickness_Total_Mean
+Optical_Thickness_Water_Mean
+Optical_Thickness_Ice_Mean
+Optical_Thickness_Total_LogMean
+Optical_Thickness_Water_LogMean
+Optical_Thickness_Ice_LogMean
+Cloud_Particle_Size_Water_Mean
+Cloud_Particle_Size_Ice_Mean
+Cloud_Top_Pressure_Total_Mean
+Liquid_Water_Path_Mean
+Ice_Water_Path_Mean
+Optical_Thickness_vs_Cloud_Top_Pressure*
+Optical_Thickness_vs_ReffICE*
+Optical_Thickness_vs_ReffLIQ*
+</TD>
+<TD ALIGN="CENTER">
+<B>Option 1:</B> Submit to CMIP6/CFMIP3 with
+affected diagnostics omitted.
+
+<B>Option 2:</B> Update to COSPv2.0.1.
+This can be done by updating your local
+COSP repository with the master (e.g. git
+pull origin master). This change only
+impacts a few lines of code.
+Highlighted changes can be seen [here](https://github.com/CFMIP/COSPv2.0/commit/74cde20c63ad9a77f69ee329bb25cfb3bfb0ba0e).
+</TD>
 </TR>
 <TR><TD ALIGN="CENTER">v2.1</TD>
-<TD ALIGN="LEFT">Errors</TD>
-<TD ALIGN="CENTER">Limitations</TD>
-<TD ALIGN="CENTER">Diagnostics</TD>
-<TD ALIGN="CENTER">Notes</TD>
+<TD ALIGN="LEFT">Not known.</TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER"></TD>
 </TR>
 </TABLE>
 </CENTER>
