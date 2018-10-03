@@ -13,9 +13,49 @@ The following table lists the accepted COSP versions for production of CMIP6 dat
 </TR>
 <TR><TD ALIGN="CENTER">v1.4.0</TD>
 <TD ALIGN="LEFT">Error in treatment of mixed-phase clouds in MODIS simulator.</TD>
-<TD ALIGN="CENTER">Limitations</TD>
-<TD ALIGN="CENTER">Diagnostics</TD>
-<TD ALIGN="CENTER">Notes</TD>
+<TD ALIGN="CENTER">Unable to produce
+diagnostics in CFMIP3 data
+request:
+Optical_Thickness_vs_ReffICE*
+Optical_Thickness_vs_ReffLIQ*</TD>
+<TD ALIGN="CENTER">MODIS simulator (field within type cosp_modis):
+<FONT size=4>
+Cloud_Fraction_Total_Mean
+Cloud_Fraction_Water_Mean
+Cloud_Fraction_Ice_Mean
+Cloud_Fraction_High_Mean
+Cloud_Fraction_Mid_Mean
+Cloud_Fraction_Low_Mean
+Optical_Thickness_Total_Mean
+Optical_Thickness_Water_Mean
+Optical_Thickness_Ice_Mean
+Optical_Thickness_Total_LogMean
+Optical_Thickness_Water_LogMean
+Optical_Thickness_Ice_LogMean
+Cloud_Particle_Size_Water_Mean
+Cloud_Particle_Size_Ice_Mean
+Cloud_Top_Pressure_Total_Mean
+Liquid_Water_Path_Mean
+Ice_Water_Path_Mean
+Optical_Thickness_vs_Cloud_Top_Pressure*
+<FONT>
+NOTE: Most impacts are expected to affect
+only column fields in which mixed-phase
+clouds are visible from the top of the
+atmosphere.</TD>
+<TD ALIGN="CENTER">
+<B>Option 1</B>: Submit to CMIP6/CFMIP3 with
+affected diagnostics omitted.
+
+<B>Option 2</B>: Update to COSPv1.4.2
+The following [patch](https://github.com/CFMIP/COSPv1/blob/beta_v1.4.2/patch.v1.4.0_to_v1.4.2.tar) (~500 lines of code) can be applied directly to your COSPv1.4
+source code to update it to v1.4.2.
+
+Highlighted changes can be seen here:
+
+For [v1.4.0 -> v1.4.1](https://github.com/CFMIP/COSPv1/commit/88a3582f5beb7cbcf0acd39bcb4d7be1833d83ee)
+
+For [v1.4.1 -> v1.4.2](https://github.com/CFMIP/COSPv1/commit/d52a21240883b29fb309e9ddb77e4f661dc047d2)</TD>
 </TR>
 <TR><TD ALIGN="CENTER">v1.4.1</TD>
 <TD ALIGN="LEFT">
