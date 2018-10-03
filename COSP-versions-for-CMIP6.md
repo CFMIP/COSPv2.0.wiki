@@ -19,7 +19,7 @@ request:
 Optical_Thickness_vs_ReffICE*
 Optical_Thickness_vs_ReffLIQ*</TD>
 <TD ALIGN="CENTER">MODIS simulator (field within type cosp_modis):
-<FONT size=4>
+<p style="font-size:11px">
 Cloud_Fraction_Total_Mean
 Cloud_Fraction_Water_Mean
 Cloud_Fraction_Ice_Mean
@@ -38,7 +38,7 @@ Cloud_Top_Pressure_Total_Mean
 Liquid_Water_Path_Mean
 Ice_Water_Path_Mean
 Optical_Thickness_vs_Cloud_Top_Pressure*
-<FONT>
+<p>
 NOTE: Most impacts are expected to affect
 only column fields in which mixed-phase
 clouds are visible from the top of the
@@ -57,13 +57,47 @@ For [v1.4.0 -> v1.4.1](https://github.com/CFMIP/COSPv1/commit/88a3582f5beb7cbcf0
 
 For [v1.4.1 -> v1.4.2](https://github.com/CFMIP/COSPv1/commit/d52a21240883b29fb309e9ddb77e4f661dc047d2)</TD>
 </TR>
+
 <TR><TD ALIGN="CENTER">v1.4.1</TD>
 <TD ALIGN="LEFT">
  <LI> Error in treatment of mixed phase clouds in MODIS simulator.
  <LI> There are 2 issues with the new MODIS diagnostics: 1) reported as fractional values, should be in percent and 2) require initialization.</TD>
 <TD ALIGN="CENTER">Limitations</TD>
-<TD ALIGN="CENTER">Diagnostics</TD>
-<TD ALIGN="CENTER">Notes</TD>
+<TD ALIGN="CENTER">
+MODIS simulator (fields within type cosp_modis):
+
+Cloud_Fraction_Total_Mean
+Cloud_Fraction_Water_Mean
+Cloud_Fraction_Ice_Mean
+Cloud_Fraction_High_Mean
+Cloud_Fraction_Mid_Mean
+Cloud_Fraction_Low_Mean
+Optical_Thickness_Total_Mean
+Optical_Thickness_Water_Mean
+Optical_Thickness_Ice_Mean
+Optical_Thickness_Total_LogMean
+Optical_Thickness_Water_LogMean
+Optical_Thickness_Ice_LogMean
+Cloud_Particle_Size_Water_Mean
+Cloud_Particle_Size_Ice_Mean
+Cloud_Top_Pressure_Total_Mean
+Liquid_Water_Path_Mean
+Ice_Water_Path_Mean
+Optical_Thickness_vs_Cloud_Top_Pressure*
+Optical_Thickness_vs_ReffICE*
+Optical_Thickness_vs_ReffLIQ*
+</TD>
+<TD ALIGN="CENTER">
+<B>Option 1:</B> Submit to CMIP6/CFMIP3 with
+affected diagnostics omitted.
+
+<B>Option 2:</B> Update to COSPv1.4.2.
+
+The following [patch](https://github.com/CFMIP/COSPv1/blob/beta_v1.4.2/patch.v1.4.1_to_v1.4.2.tar) (18 lines of code) can be applied directly to your COSPv1.4.1 source code to update it to v1.4.2.
+
+Highlighted changes can be seen [here](https://github.com/CFMIP/COSPv1/commit/d52a21240883b29fb309e9ddb77e4f661dc047d2).
+</TD>
+
 <TR><TD ALIGN="CENTER">v1.4.2</TD>
 <TD ALIGN="LEFT">Errors</TD>
 <TD ALIGN="CENTER">Limitations</TD>
@@ -71,10 +105,10 @@ For [v1.4.1 -> v1.4.2](https://github.com/CFMIP/COSPv1/commit/d52a21240883b29fb3
 <TD ALIGN="CENTER">Notes</TD>
 </TR>
 <TR><TD ALIGN="CENTER">v1.4.3</TD>
-<TD ALIGN="LEFT">Errors</TD>
-<TD ALIGN="CENTER">Limitations</TD>
-<TD ALIGN="CENTER">Diagnostics</TD>
-<TD ALIGN="CENTER">Notes</TD>
+<TD ALIGN="LEFT">Not known.</TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER"></TD>
+<TD ALIGN="CENTER">No action needed.</TD>
 </TR>
 </TABLE>
 <TABLE CELLPADDING=3 BORDER="1">
