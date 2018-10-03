@@ -1,5 +1,7 @@
 **UNDER DEVELOPMENT**
 
+
+
 The following table lists the accepted COSP versions for production of CMIP6 data. Older versions contain bugs that affect some some diagnostics or lack some capabilities, so we recommend to update to the latest version whenever possible.
 
 <CENTER>
@@ -16,29 +18,48 @@ The following table lists the accepted COSP versions for production of CMIP6 dat
 <TD ALIGN="CENTER">Unable to produce
 diagnostics in CFMIP3 data
 request:
-Optical_Thickness_vs_ReffICE*
-Optical_Thickness_vs_ReffLIQ*</TD>
+<SUB>Optical_Thickness_vs_ReffICE*
+Optical_Thickness_vs_ReffLIQ*</SUB></TD>
 <TD ALIGN="CENTER">MODIS simulator (field within type cosp_modis):
-<p style="font-size:11px">
+
+<SUB>
+
 Cloud_Fraction_Total_Mean
+
 Cloud_Fraction_Water_Mean
+
 Cloud_Fraction_Ice_Mean
+
 Cloud_Fraction_High_Mean
+
 Cloud_Fraction_Mid_Mean
+
 Cloud_Fraction_Low_Mean
+
 Optical_Thickness_Total_Mean
+
 Optical_Thickness_Water_Mean
+
 Optical_Thickness_Ice_Mean
+
 Optical_Thickness_Total_LogMean
+
 Optical_Thickness_Water_LogMean
+
 Optical_Thickness_Ice_LogMean
+
 Cloud_Particle_Size_Water_Mean
+
 Cloud_Particle_Size_Ice_Mean
+
 Cloud_Top_Pressure_Total_Mean
+
 Liquid_Water_Path_Mean
+
 Ice_Water_Path_Mean
+
 Optical_Thickness_vs_Cloud_Top_Pressure*
-<p>
+</SUB>
 NOTE: Most impacts are expected to affect
 only column fields in which mixed-phase
 clouds are visible from the top of the
@@ -66,26 +87,48 @@ For [v1.4.1 -> v1.4.2](https://github.com/CFMIP/COSPv1/commit/d52a21240883b29fb3
 <TD ALIGN="CENTER">
 MODIS simulator (fields within type cosp_modis):
 
+<SUB>
+
 Cloud_Fraction_Total_Mean
+
 Cloud_Fraction_Water_Mean
+
 Cloud_Fraction_Ice_Mean
+
 Cloud_Fraction_High_Mean
+
 Cloud_Fraction_Mid_Mean
+
 Cloud_Fraction_Low_Mean
+
 Optical_Thickness_Total_Mean
+
 Optical_Thickness_Water_Mean
+
 Optical_Thickness_Ice_Mean
+
 Optical_Thickness_Total_LogMean
+
 Optical_Thickness_Water_LogMean
+
 Optical_Thickness_Ice_LogMean
+
 Cloud_Particle_Size_Water_Mean
+
 Cloud_Particle_Size_Ice_Mean
+
 Cloud_Top_Pressure_Total_Mean
+
 Liquid_Water_Path_Mean
+
 Ice_Water_Path_Mean
+
 Optical_Thickness_vs_Cloud_Top_Pressure*
+
 Optical_Thickness_vs_ReffICE*
+
 Optical_Thickness_vs_ReffLIQ*
+</SUB>
 </TD>
 <TD ALIGN="CENTER">
 <B>Option 1:</B> Submit to CMIP6/CFMIP3 with
@@ -126,26 +169,48 @@ Highlighted changes can be seen [here](https://github.com/CFMIP/COSPv1/commit/d5
 MODIS simulator (fields within type
 cosp_outputs):
 
+<SUB>
+
 Cloud_Fraction_Total_Mean
+
 Cloud_Fraction_Water_Mean
+
 Cloud_Fraction_Ice_Mean
+
 Cloud_Fraction_High_Mean
+
 Cloud_Fraction_Mid_Mean
+
 Cloud_Fraction_Low_Mean
+
 Optical_Thickness_Total_Mean
+
 Optical_Thickness_Water_Mean
+
 Optical_Thickness_Ice_Mean
+
 Optical_Thickness_Total_LogMean
+
 Optical_Thickness_Water_LogMean
+
 Optical_Thickness_Ice_LogMean
+
 Cloud_Particle_Size_Water_Mean
+
 Cloud_Particle_Size_Ice_Mean
+
 Cloud_Top_Pressure_Total_Mean
+
 Liquid_Water_Path_Mean
+
 Ice_Water_Path_Mean
+
 Optical_Thickness_vs_Cloud_Top_Pressure*
+
 Optical_Thickness_vs_ReffICE*
+
 Optical_Thickness_vs_ReffLIQ*
+</SUB>
 </TD>
 <TD ALIGN="CENTER">
 <B>Option 1:</B> Submit to CMIP6/CFMIP3 with
