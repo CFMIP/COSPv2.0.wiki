@@ -11,6 +11,8 @@ In order to develop a change, you will need your own forked copy of the COSP rep
 COSP provides you with a battery of regression tests to check that your changes don’t break the code. Test your changes regularly, not only at the end of the development process. This will help identify problems early.
 This section will be expanded with examples of the testing process.
 
+Any modification that reduces the performance and it is not protected by a logical switch (e.g. new simulator or diagnostic) will have to be strongly motivated.
+
 # Document your change
 Add meaningful comments to the source code, and modify the documentation if necessary.
 
