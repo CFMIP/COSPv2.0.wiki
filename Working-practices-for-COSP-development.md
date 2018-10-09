@@ -19,7 +19,9 @@ Once you are happy with the changes and documentation, and all the necessary tes
 
 If answers change, provide a detailed explanation why the code changes modify the results. This will trigger discussion with the PMC about your changes.
 
-A member of the PMC will act a code reviewer.Typically, the reviewer will suggest improvements and modifications that will lead to iterations in the modified code. Once the reviewer is satisfied, they will approve the changes and the branch will be ready for merging.
+The developer should assess the impact of the change and the need for a review and get agreement from the PMC. The review process is open to community members outside the PMC. If a review is considered necessary, the developer should find someone to do the review, not necessarily a PMC member.
+
+Typically, the reviewer will suggest improvements and modifications that will lead to iterations in the modified code.  Once the reviewer is satisfied, they will approve the changes and the branch will be ready for merging.
 
 # Merge to the master branch (trunk)
 Now that your changes have been reviewed, tested, and approved, a member of the PMC will merge your code into the master branch.
