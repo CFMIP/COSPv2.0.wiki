@@ -29,7 +29,7 @@ Note that setting cosp_amwg=.true. is the equivalent of setting:
 6) Run CAM for at least one year including months needed for DJF averaging
 7) Run the latest version of the AMWG diagnostics package
 
-COSP outputs available in CAM:
+**COSP outputs available in CAM:**
 
-COSP namelist options in CAM:
+**COSP namelist options in CAM:**
 
