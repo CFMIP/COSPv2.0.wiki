@@ -24,13 +24,13 @@ Note that setting cosp_amwg=.true. is the equivalent of setting:
 `cosp_lmodis_sim = .true.`  
 `cosp_nradsteps = 3`  
 `cosp_ncolumns = 10`  
-6) Build the model and Run CESM for at least one year including months needed for DJF averaging
+6) Build the model and Run CESM for at least one year including months needed for DJF averaging.  
 `qcmd -- ./case.build`  
 `./xmlchange STOP_OPTION="nmonths",STOP_N=1`    
 `./xmlchange REST_N=1,REST_OPTION="nmonths",RESUBMIT=0,CONTINUE_RUN=FALSE`  
 `./xmlchange PROJECT=$PROJECTCODE,JOB_WALLCLOCK_TIME="01:00:00",JOB_QUEUE="regular"`  
 `./case.submit`  
-7) Run the latest version of the AMWG diagnostics package on your outputs
+7) Run the latest version of the AMWG diagnostics package on your outputs.  
 
 **What COSP2 outputs available in CESM2/CAM6?**
 CALIPSO (+OPAQ outputs new in COSP2)
