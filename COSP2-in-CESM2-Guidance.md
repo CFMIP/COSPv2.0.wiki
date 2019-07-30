@@ -9,11 +9,11 @@ At this time, COSP2 has been implemented with CESM1/CAM6 physics and released to
 `cd cime/scripts`  
 `./create_newcase --case /glade/u/home/$USER/$CASE_NAME --compset B1850 --res f09_g17`  
 `cd /glade/u/home/$USER/$CASE_NAME`
-3) Configure CAM6 so that you compile with COSP  
+3) Configure CAM so that you compile with COSP  
 `./xmlchange CAM_CONFIG_OPTS="-phys cam6 -co2_cycle -cosp`
 4) Set up the case  
 `./cesm_setup`
-5) Edit the CAM namelist to set your options for COSP.  A common option will be to run with cosp_amwg. With this setting in the CAM namelist, you will run the radar, lidar, modis, misr and isccp simulators, and save the monthly COSP outputs needed for the AMWG diagnostics package in the CAM *h0* history files.
+5) Edit the CAM namelist and include COSP.  A common option will be to run with cosp_amwg set to true. With this setting in the CAM namelist, you will run the radar, lidar, modis, misr and isccp simulators, and save the monthly COSP outputs needed for the AMWG diagnostics package in the CAM *h0* history files.
 `cosp_amwg=.true.`  
 Note that setting cosp_amwg=.true. is the equivalent of setting:  
 `cosp_histfile_num = 1`  
