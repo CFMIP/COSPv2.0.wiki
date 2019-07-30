@@ -30,6 +30,11 @@ Note that setting cosp_amwg=.true. is the equivalent of setting:
 7) Run the latest version of the AMWG diagnostics package
 
 **COSP outputs available in CAM:**
+CALIPSO (+OPAQ outputs new in COSP2)
+CloudSat (+PREC outputs new in COSP2)
+MISR
+MODIS (2 new outputs in COSP2)
+ISCCP
 
 **COSP namelist options in CAM:**
 
