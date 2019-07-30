@@ -13,9 +13,9 @@ At this time, COSP2 has been implemented with CESM1/CAM6 physics and released to
 `./xmlchange CAM_CONFIG_OPTS="-phys cam6 -co2_cycle -cosp`
 4) Set up the case  
 `./cesm_setup`
-5) Edit the CAM namelist and include COSP.  A common option will be to run with cosp_amwg set to true. With this setting in the CAM namelist, you will run the radar, lidar, modis, misr and isccp simulators, and save the monthly COSP outputs needed for the AMWG diagnostics package in the CAM h0 history files.  
+5) Edit the CAM namelist by adding text to user_nl_cam to run/configure COSP.  The simplest option is to run with cosp_amwg set to true. With this setting in the CAM namelist, you will run the radar, lidar, modis, misr and isccp simulators, and save the monthly COSP outputs needed for the AMWG diagnostics package in the CAM h0 history files.  
 `cosp_amwg=.true.`  
-Note that setting cosp_amwg=.true. is the equivalent of setting:  
+Note that setting cosp_amwg=.true. is the equivalent of setting the following CAM namelist options:  
 `cosp_histfile_num = 1`  
 `cosp_lisccp_sim = .true.`  
 `cosp_lradar_sim = .true.`  
@@ -24,6 +24,7 @@ Note that setting cosp_amwg=.true. is the equivalent of setting:
 `cosp_lmodis_sim = .true.`  
 `cosp_nradsteps = 3`  
 `cosp_ncolumns = 10`  
+A complete list of COSP-related CAM namelist options is provided below.  
 6) Build the model and Run CESM for at least one year including months needed for DJF averaging.  
 `qcmd -- ./case.build`  
 `./xmlchange STOP_OPTION="nmonths",STOP_N=1`    
