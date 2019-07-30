@@ -1,12 +1,12 @@
 At this time, COSP2 has been implemented with CESM1/CAM6 physics and released to the public.  Here we provide answers to some frequently asked questions.  COSP2/CESM2 contacts are Jennifer Kay (University of Colorado/CIRES), Dustin Swales (University of Colorado/CIRES) and Brian Medeiros (NCAR).
 
 **What is the easiest way to run COSP within CAM and look at COSP diagnostics using the AMWG diagnostics package?**  The instructions below assume you are running on Cheyenne but steps will be similar on other supercomputers.
-1) Get the CESM2 code from github and check out the externals
+1. Get the CESM2 code from github and check out the externals
 `git clone  https://github.com/ESCOMP/cesm.git cesm2`
-
+`cd cesm2`
 `./manage_externals/checkout_externals`
-2) Create the case COSP2_CESM2 and go to your case directory
-`cd cesm2/cime/scripts`
+2. Create the case COSP2_CESM2 and go to your case directory
+`cd cime/scripts`
 `./create_newcase --case /glade/u/home/$USER/COSP2_CESM2 --compset B1850 --res f09_g17`
 `cd /glade/u/home/$USER/COSP2_CESM2`
 3) Configure CAM6 so that you compile with COSP
