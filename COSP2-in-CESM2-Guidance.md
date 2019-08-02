@@ -34,11 +34,71 @@ A complete list of COSP-related CAM namelist options is provided below.
 7) Run the latest version of the [AMWG Diagnostics Package](http://www.cesm.ucar.edu/working_groups/Atmosphere/amwg-diagnostics-package/) on your outputs.  
 
 **What COSP2 outputs available in CESM2/CAM6?**  
-CALIPSO (+OPAQ outputs new in COSP2)  
-CloudSat (+PREC outputs new in COSP2)  
-MISR  
-MODIS (2 new outputs in COSP2)  
-ISCCP  
+Note all of these outputs are defined in the CAM/COSP2 interface (…/components/cam/src/physics/cam/cospsimulator_intr.F90)
+Variables are listed as CAMHISTNAME,dimensions,units,long_name.
+**CALIPSO**
+`'CLDLOW_CAL',horiz_only,'percent','Calipso Low-level Cloud Fraction'`  
+`'CLDMED_CAL',horiz_only,'percent','Calipso Mid-level Cloud Fraction'`  
+`'CLDHGH_CAL',horiz_only,'percent','Calipso High-level Cloud Fraction'`    
+`'CLDTOT_CAL',horiz_only,'percent','Calipso Total Cloud Fraction'`  
+`'CLD_CAL',(/'cosp_ht'/),'percent','Calipso Cloud Fraction (532 nm)'`  
+`'RFL_PARASOL',(/'cosp_sza'/),'fraction','PARASOL-like mono-directional reflectance '`
+`'CFAD_SR532_CAL',(/'cosp_sr','cosp_ht'/),'fraction',`  
+`'MOL532_CAL',(/'lev'/),'m-1sr-1','Calipso Molecular Backscatter (532 nm) '`  
+`'ATB532_CAL',(/'cosp_scol','lev'/),'no_unit_log10(x)'`  
+`'CLD_CAL_LIQ', (/'cosp_ht'/), 'percent', 'Calipso Liquid Cloud Fraction'`  
+`'CLD_CAL_ICE', (/'cosp_ht'/), 'percent', 'Calipso Ice Cloud Fraction'`  
+`'CLD_CAL_UN', (/'cosp_ht'/),'percent', 'Calipso Undefined-Phase Cloud Fraction'`  
+`'CLD_CAL_TMP', (/'cosp_ht'/), 'percent', 'NOT SURE WHAT THIS IS Cloud Fraction'`  
+`'CLD_CAL_TMPLIQ', (/'cosp_ht'/), 'percent', 'NOT SURE WHAT THIS IS Cloud Fraction'`  
+`'CLD_CAL_TMPICE', (/'cosp_ht'/), 'percent', 'NOT SURE WHAT THIS IS Cloud Fraction'`  
+`'CLD_CAL_TMPUN', (/'cosp_ht'/), 'percent', 'NOT SURE WHAT THIS IS Cloud Fraction'`  
+`'CLDTOT_CAL_ICE', horiz_only,'percent','Calipso Total Ice Cloud Fraction'`  
+`'CLDTOT_CAL_LIQ', horiz_only,'percent','Calipso Total Liquid Cloud Fraction'`  
+`'CLDTOT_CAL_UN',horiz_only,'percent','Calipso Total Undefined-Phase Cloud Fraction'`  
+`'CLDHGH_CAL_ICE',horiz_only,'percent','Calipso High-level Ice Cloud Fraction'`  
+`'CLDHGH_CAL_LIQ',horiz_only,'percent','Calipso High-level Liquid Cloud Fraction'`  
+`'CLDHGH_CAL_UN',horiz_only,'percent','Calipso High-level Undefined-Phase Cloud Fraction'`  
+`'CLDMED_CAL_ICE',horiz_only,'percent','Calipso Mid-level Ice Cloud Fraction'`  
+`'CLDMED_CAL_LIQ',horiz_only,'percent','Calipso Mid-level Liquid Cloud Fraction'`  
+`'CLDMED_CAL_UN',horiz_only,'percent','Calipso Mid-level Undefined-Phase Cloud Fraction'`  
+`'CLDLOW_CAL_ICE',horiz_only,'percent','Calipso Low-level Ice Cloud Fraction'`  
+`'CLDLOW_CAL_LIQ',horiz_only,'percent','Calipso Low-level Liquid Cloud Fraction'`  
+`'CLDLOW_CAL_UN',horiz_only,'percent','Calipso Low-level Undefined-Phase Cloud Fraction'`  
+`!'CLDOPQ_CAL',horiz_only,'percent','CALIPSO Opaque Cloud Cover'`  
+`!'CLDTHN_CAL',horiz_only,'percent','CALIPSO Thin Cloud Cover'`  
+`!'CLDZOPQ_CAL',horiz_only,'m','CALIPSO z_opaque Altitude'`  
+`!'CLDOPQ_CAL_2D',(/'cosp_ht'/),'percent', 'CALIPSO Opaque Cloud Fraction'`  
+`!'CLDTHN_CAL_2D',(/'cosp_ht'/),'percent', 'CALIPSO Thin Cloud Fraction'`  
+`!'CLDZOPQ_CAL_2D',(/'cosp_ht'/),'percent', 'CALIPSO z_opaque Fraction'`  
+`!'OPACITY_CAL_2D',(/'cosp_ht'/),'percent', 'CALIPSO opacity Fraction'`  
+`!'CLDOPQ_CAL_TMP',horiz_only,'K','CALIPSO Opaque Cloud Temperature'`  
+`!'CLDTHN_CAL_TMP',horiz_only,'K','CALIPSO Thin Cloud Temperature'`  
+`!'CLDZOPQ_CAL_TMP',horiz_only,'K','CALIPSO z_opaque Temperature'`  
+`!'CLDOPQ_CAL_Z',horiz_only,'m','CALIPSO Opaque Cloud Altitude'`  
+`!'CLDTHN_CAL_Z',horiz_only,'m','CALIPSO Thin Cloud Altitude'`  
+`!'CLDTHN_CAL_EMIS',horiz_only, '1','CALIPSO Thin Cloud Emissivity'`  
+`!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude with respect to surface-elevation'`  
+`!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude with respect to surface-elevation'`  
+`!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude with respect to surface-elevation'`  
+
+
+**CloudSat** 
+**MISR  **
+**MODIS (2 new outputs in COSP2)  **
+**ISCCP**  
+`'FISCCP1_COSP',(/'cosp_tau','cosp_prs'/),'percent'`  
+`'CLDTOT_ISCCP', '1','percent'`  
+`'MEANCLDALB_ISCCP','1','Mean cloud albedo*CLDTOT_ISCCP'`  
+`'MEANPTOP_ISCCP','1','Pa','Mean cloud top pressure*CLDTOT_ISCCP'`  
+`'MEANTAU_ISCCP','1','Mean optical thickness*CLDTOT_ISCCP'`  
+`'MEANTB_ISCCP','1','K','Mean Infrared Tb from ISCCP simulator'`  
+`'MEANTBCLR_ISCCP','1','A','K','Mean Clear-sky Infrared Tb from ISCCP simulator'`  
+`'TAU_ISCCP',(/'cosp_scol'/),'I','1','Optical Depth in each Subcolumn'`  
+`'CLDPTOP_ISCCP',(/'cosp_scol'/),'I','Pa','Cloud Top Pressure in each Subcolumn'`  
+
+
+
 
 **What COSP namelist options are available in CAM?**  
 CAM namelist variables for COSP available with CESM1_1_1 and after, default values are in ():  
