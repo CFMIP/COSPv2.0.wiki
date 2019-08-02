@@ -65,6 +65,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'CLDLOW_CAL_ICE',horiz_only,'percent','Calipso Low-level Ice Cloud Fraction'`  
 `'CLDLOW_CAL_LIQ',horiz_only,'percent','Calipso Low-level Liquid Cloud Fraction'`  
 `'CLDLOW_CAL_UN',horiz_only,'percent','Calipso Low-level Undefined-Phase Cloud Fraction'`  
+**CALIPSO - coming soon**  
 `!'CLDOPQ_CAL',horiz_only,'percent','CALIPSO Opaque Cloud Cover'`  
 `!'CLDTHN_CAL',horiz_only,'percent','CALIPSO Thin Cloud Cover'`  
 `!'CLDZOPQ_CAL',horiz_only,'m','CALIPSO z_opaque Altitude'`  
@@ -78,10 +79,10 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `!'CLDOPQ_CAL_Z',horiz_only,'m','CALIPSO Opaque Cloud Altitude'`  
 `!'CLDTHN_CAL_Z',horiz_only,'m','CALIPSO Thin Cloud Altitude'`  
 `!'CLDTHN_CAL_EMIS',horiz_only, '1','CALIPSO Thin Cloud Emissivity'`  
-`!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude wrt surface-elevation'`  
-`!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude wrt to surface-elevation'`  
-`!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude wrt to surface-elevation'`  
-**CloudSat** 
+`!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude wrt surf.-elev.'`  
+`!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude wrt to surf.-elev.'`  
+`!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude wrt to surf.-elev.'`  
+**CloudSat**  
 `'DBZE_CS',(/'cosp_scol','lev'/),'dBZe',' Radar dBZe (94 GHz) in each Subcolumn'`  
 `'CS_NOPRECIP',horiz_only,'1','CloudSat No Rain Fraction'`  
 `'CS_RAINPOSS',horiz_only,'1','Cloudsat Rain Possible Fraction'`  
@@ -96,7 +97,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'CS_PIA', horiz_only,'dBZ','CloudSat Radar Path Integrated Attenuation'`  
 **MISR**  
 `'CLD_MISR',(/'cosp_tau','cosp_htmisr'/),'percent','Cloud Fraction from MISR Simulator'`   
-**MODIS (2 new outputs in COSP2)**  
+**MODIS**  
 `'CLTMODIS',horiz_only,'%','MODIS Total Cloud Fraction'`  
 `'CLWMODIS',horiz_only,'%','MODIS Liquid Cloud Fraction'`
 `'CLIMODIS',horiz_only,'%','MODIS Ice Cloud Fraction'`  
