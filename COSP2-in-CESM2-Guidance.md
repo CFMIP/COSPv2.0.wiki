@@ -84,6 +84,27 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 **CloudSat**   
 **MISR**  
 **MODIS (2 new outputs in COSP2)**  
+`'CLTMODIS',horiz_only,'%','MODIS Total Cloud Fraction'`  
+`'CLWMODIS',horiz_only,'%','MODIS Liquid Cloud Fraction'`
+`'CLIMODIS',horiz_only,'%','MODIS Ice Cloud Fraction'`  
+`'CLHMODIS',horiz_only,'%','MODIS High Level Cloud Fraction'`  
+`'CLMMODIS',horiz_only,'%','MODIS Mid Level Cloud Fraction'`  
+`'CLLMODIS',horiz_only,'%','MODIS Low Level Cloud Fraction'`  
+`'TAUTMODIS',horiz_only,'1','MODIS Total Cloud Optical Thickness*CLTMODIS'`  
+`'TAUWMODIS',horiz_only,'1','MODIS Liquid Cloud Optical Thickness*CLWMODIS'`  
+`'TAUIMODIS',horiz_only,'1','MODIS Ice Cloud Optical Thickness*CLIMODIS'`  
+`'TAUTLOGMODIS',horiz_only,'1','MODIS Total Cloud Optical Thickness (Log10 Mean)*CLTMODIS'`  
+`'TAUWLOGMODIS',horiz_only,'1','MODIS Liquid Cloud Optical Thickness (Log10 Mean)*CLWMODIS'`  
+`'TAUILOGMODIS',horiz_only,'1','MODIS Ice Cloud Optical Thickness (Log10 Mean)*CLIMODIS'`  
+`'REFFCLWMODIS',horiz_only,'m','MODIS Liquid Cloud Particle Size*CLWMODIS'`  
+`'REFFCLIMODIS',horiz_only,'m','MODIS Ice Cloud Particle Size*CLIMODIS'`  
+`'PCTMODIS',horiz_only,'Pa','MODIS Cloud Top Pressure*CLTMODIS'`  
+`'LWPMODIS',horiz_only,'kg m-2','MODIS Cloud Liquid Water Path*CLWMODIS'`  
+`'IWPMODIS',horiz_only,'kg m-2','MODIS Cloud Ice Water Path*CLIMODIS'`  
+`'CLMODIS',(/'cosp_tau_modis','cosp_prs'/),'%','MODIS Cloud Area Fraction'`  
+`'CLRIMODIS',(/'cosp_tau_modis','cosp_reffice'/),'%','MODIS Cloud Area Fraction'`  
+`'CLRLMODIS',(/'cosp_tau_modis','cosp_reffliq'/),'%','MODIS Cloud Area Fraction'`  
+
 **ISCCP**  
 `'FISCCP1_COSP',(/'cosp_tau','cosp_prs'/),'percent'`  
 `'CLDTOT_ISCCP', '1','percent'`  
