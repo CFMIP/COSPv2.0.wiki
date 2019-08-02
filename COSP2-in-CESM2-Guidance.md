@@ -34,7 +34,7 @@ A complete list of COSP-related CAM namelist options is provided below.
 7) Run the latest version of the [AMWG Diagnostics Package](http://www.cesm.ucar.edu/working_groups/Atmosphere/amwg-diagnostics-package/) on your outputs.  
 
 **What COSP2 outputs available in CESM2/CAM6?**  
-Note all of these outputs are defined in the CAM/COSP2 interface (…/components/cam/src/physics/cam/cospsimulator_intr.F90).
+Note all of these outputs are defined in the CAM/COSP2 interface (…/components/cam/src/physics/cam/cospsimulator_intr.F90).  
 Variables are listed as CAMHISTNAME,dimensions,units,long_name.  
 **CALIPSO**  
 `'CLDLOW_CAL',horiz_only,'percent','Calipso Low-level Cloud Fraction'`  
@@ -99,7 +99,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'CLD_MISR',(/'cosp_tau','cosp_htmisr'/),'percent','Cloud Fraction from MISR Simulator'`   
 **MODIS**  
 `'CLTMODIS',horiz_only,'%','MODIS Total Cloud Fraction'`  
-`'CLWMODIS',horiz_only,'%','MODIS Liquid Cloud Fraction'`
+`'CLWMODIS',horiz_only,'%','MODIS Liquid Cloud Fraction'`  
 `'CLIMODIS',horiz_only,'%','MODIS Ice Cloud Fraction'`  
 `'CLHMODIS',horiz_only,'%','MODIS High Level Cloud Fraction'`  
 `'CLMMODIS',horiz_only,'%','MODIS Mid Level Cloud Fraction'`  
