@@ -81,11 +81,9 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude with respect to surface-elevation'`  
 `!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude with respect to surface-elevation'`  
 `!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude with respect to surface-elevation'`  
-
-
-**CloudSat** 
-**MISR  **
-**MODIS (2 new outputs in COSP2)  **
+**CloudSat**   
+**MISR**  
+**MODIS (2 new outputs in COSP2)**  
 **ISCCP**  
 `'FISCCP1_COSP',(/'cosp_tau','cosp_prs'/),'percent'`  
 `'CLDTOT_ISCCP', '1','percent'`  
