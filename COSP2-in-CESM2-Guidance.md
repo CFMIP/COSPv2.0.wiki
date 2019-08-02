@@ -34,9 +34,9 @@ A complete list of COSP-related CAM namelist options is provided below.
 7) Run the latest version of the [AMWG Diagnostics Package](http://www.cesm.ucar.edu/working_groups/Atmosphere/amwg-diagnostics-package/) on your outputs.  
 
 **What COSP2 outputs available in CESM2/CAM6?**  
-Note all of these outputs are defined in the CAM/COSP2 interface (…/components/cam/src/physics/cam/cospsimulator_intr.F90)
-Variables are listed as CAMHISTNAME,dimensions,units,long_name.
-**CALIPSO**
+Note all of these outputs are defined in the CAM/COSP2 interface (…/components/cam/src/physics/cam/cospsimulator_intr.F90).
+Variables are listed as CAMHISTNAME,dimensions,units,long_name.  
+**CALIPSO**  
 `'CLDLOW_CAL',horiz_only,'percent','Calipso Low-level Cloud Fraction'`  
 `'CLDMED_CAL',horiz_only,'percent','Calipso Mid-level Cloud Fraction'`  
 `'CLDHGH_CAL',horiz_only,'percent','Calipso High-level Cloud Fraction'`    
@@ -78,9 +78,9 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `!'CLDOPQ_CAL_Z',horiz_only,'m','CALIPSO Opaque Cloud Altitude'`  
 `!'CLDTHN_CAL_Z',horiz_only,'m','CALIPSO Thin Cloud Altitude'`  
 `!'CLDTHN_CAL_EMIS',horiz_only, '1','CALIPSO Thin Cloud Emissivity'`  
-`!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude with respect to surface-elevation'`  
-`!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude with respect to surface-elevation'`  
-`!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude with respect to surface-elevation'`  
+`!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude wrt surface-elevation'`  
+`!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude wrt to surface-elevation'`  
+`!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude wrt to surface-elevation'`  
 **CloudSat**   
 **MISR**  
 **MODIS (2 new outputs in COSP2)**  
