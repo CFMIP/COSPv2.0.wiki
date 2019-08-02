@@ -121,12 +121,12 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 
 **ISCCP**  
 `'FISCCP1_COSP',(/'cosp_tau','cosp_prs'/),'percent'`  
-`'CLDTOT_ISCCP', '1','percent'`  
-`'MEANCLDALB_ISCCP','1','Mean cloud albedo*CLDTOT_ISCCP'`  
-`'MEANPTOP_ISCCP','1','Pa','Mean cloud top pressure*CLDTOT_ISCCP'`  
-`'MEANTAU_ISCCP','1','Mean optical thickness*CLDTOT_ISCCP'`  
-`'MEANTB_ISCCP','1','K','Mean Infrared Tb from ISCCP simulator'`  
-`'MEANTBCLR_ISCCP','1','A','K','Mean Clear-sky Infrared Tb from ISCCP simulator'`  
+`'CLDTOT_ISCCP',horiz_only,'1','percent'`  
+`'MEANCLDALB_ISCCP',horiz_only,'1','Mean cloud albedo*CLDTOT_ISCCP'`  
+`'MEANPTOP_ISCCP',horiz_only,'1','Pa','Mean cloud top pressure*CLDTOT_ISCCP'`  
+`'MEANTAU_ISCCP',horiz_only,'1','Mean optical thickness*CLDTOT_ISCCP'`  
+`'MEANTB_ISCCP',horiz_only,'1','K','Mean Infrared Tb from ISCCP simulator'`  
+`'MEANTBCLR_ISCCP',horiz_only,'1','A','K','Mean Clear-sky Infrared Tb from ISCCP simulator'`  
 `'TAU_ISCCP',(/'cosp_scol'/),'I','1','Optical Depth in each Subcolumn'`  
 `'CLDPTOP_ISCCP',(/'cosp_scol'/),'I','Pa','Cloud Top Pressure in each Subcolumn'`  
 
