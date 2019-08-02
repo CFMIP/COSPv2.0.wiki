@@ -81,8 +81,21 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `!'CLDOPQ_CAL_SE',horiz_only,'m', 'CALIPSO Opaque Cloud Altitude wrt surface-elevation'`  
 `!'CLDTHN_CAL_SE', horiz_only,'m','CALIPSO Thin Cloud Altitude wrt to surface-elevation'`  
 `!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude wrt to surface-elevation'`  
-**CloudSat**   
+**CloudSat** 
+`'DBZE_CS',(/'cosp_scol','lev'/),'dBZe',' Radar dBZe (94 GHz) in each Subcolumn'`  
+`'CS_NOPRECIP',horiz_only,'1','CloudSat No Rain Fraction'`  
+`'CS_RAINPOSS',horiz_only,'1','Cloudsat Rain Possible Fraction'`  
+`'CS_RAINPROB',horiz_only,'1','CloudSat Rain Probable Fraction'`  
+`'CS_RAINCERT',horiz_only,'1','CloudSat Rain Certain Fraction'`  
+`'CS_SNOWPOSS',horiz_only,'1','CloudSat Snow Possible Fraction'`  
+`'CS_SNOWCERT',horiz_only,'1', 'CloudSat Snow Certain Fraction'`  
+`'CS_MIXPOSS',horiz_only,'1', 'CloudSat Mixed Possible Fraction'`  
+`'CS_MIXCERT',horiz_only,'1','CloudSat Mixed Certain Fraction'`  
+`'CS_RAINHARD',horiz_only,'1','CloudSat Heavy Rain Fraction'`  
+`'CS_UN', horiz_only,'1','CloudSat Unclassified Precipitation Fraction'`  
+`'CS_PIA', horiz_only,'dBZ','CloudSat Radar Path Integrated Attenuation'`  
 **MISR**  
+`'CLD_MISR',(/'cosp_tau','cosp_htmisr'/),'percent','Cloud Fraction from MISR Simulator'`   
 **MODIS (2 new outputs in COSP2)**  
 `'CLTMODIS',horiz_only,'%','MODIS Total Cloud Fraction'`  
 `'CLWMODIS',horiz_only,'%','MODIS Liquid Cloud Fraction'`
