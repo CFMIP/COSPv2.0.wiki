@@ -43,9 +43,9 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'CLDTOT_CAL',horiz_only,'percent','Calipso Total Cloud Fraction'`  
 `'CLD_CAL',(/'cosp_ht'/),'percent','Calipso Cloud Fraction (532 nm)'`  
 `'RFL_PARASOL',(/'cosp_sza'/),'fraction','PARASOL-like mono-directional reflectance '`
-`'CFAD_SR532_CAL',(/'cosp_sr','cosp_ht'/),'fraction',`  
+`'CFAD_SR532_CAL',(/'cosp_sr','cosp_ht'/),'fraction','Calipso Scattering Ratio CFAD (532 nm)'`  
 `'MOL532_CAL',(/'lev'/),'m-1sr-1','Calipso Molecular Backscatter (532 nm) '`  
-`'ATB532_CAL',(/'cosp_scol','lev'/),'no_unit_log10(x)'`  
+`'ATB532_CAL',(/'cosp_scol','lev'/),'no_unit_log10(x)','Calipso Attenuated Total Backscatter (532 nm) in each Subcolumn'`  
 `'CLD_CAL_LIQ', (/'cosp_ht'/), 'percent', 'Calipso Liquid Cloud Fraction'`  
 `'CLD_CAL_ICE', (/'cosp_ht'/), 'percent', 'Calipso Ice Cloud Fraction'`  
 `'CLD_CAL_UN', (/'cosp_ht'/),'percent', 'Calipso Undefined-Phase Cloud Fraction'`  
@@ -118,8 +118,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'CLMODIS',(/'cosp_tau_modis','cosp_prs'/),'%','MODIS Cloud Area Fraction'`  
 `'CLRIMODIS',(/'cosp_tau_modis','cosp_reffice'/),'%','MODIS Cloud Area Fraction'`  
 `'CLRLMODIS',(/'cosp_tau_modis','cosp_reffliq'/),'%','MODIS Cloud Area Fraction'`  
-
-**ISCCP**  
+ **ISCCP**  
 `'FISCCP1_COSP',(/'cosp_tau','cosp_prs'/),'percent'`  
 `'CLDTOT_ISCCP',horiz_only,'1','percent'`  
 `'MEANCLDALB_ISCCP',horiz_only,'1','Mean cloud albedo*CLDTOT_ISCCP'`  
@@ -129,9 +128,6 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'MEANTBCLR_ISCCP',horiz_only,'1','A','K','Mean Clear-sky Infrared Tb from ISCCP simulator'`  
 `'TAU_ISCCP',(/'cosp_scol'/),'I','1','Optical Depth in each Subcolumn'`  
 `'CLDPTOP_ISCCP',(/'cosp_scol'/),'I','Pa','Cloud Top Pressure in each Subcolumn'`  
-
-
-
 
 **What COSP namelist options are available in CAM?**  
 CAM namelist variables for COSP available with CESM1_1_1 and after, default values are in ():  
