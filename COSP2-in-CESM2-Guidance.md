@@ -65,7 +65,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `'CLDLOW_CAL_ICE',horiz_only,'percent','Calipso Low-level Ice Cloud Fraction'`  
 `'CLDLOW_CAL_LIQ',horiz_only,'percent','Calipso Low-level Liquid Cloud Fraction'`  
 `'CLDLOW_CAL_UN',horiz_only,'percent','Calipso Low-level Undefined-Phase Cloud Fraction'`  
-**CALIPSO - coming soon**  
+**CALIPSO - coming soon, pending review/fix from R. Guzman/D. Swales**  
 `!'CLDOPQ_CAL',horiz_only,'percent','CALIPSO Opaque Cloud Cover'`  
 `!'CLDTHN_CAL',horiz_only,'percent','CALIPSO Thin Cloud Cover'`  
 `!'CLDZOPQ_CAL',horiz_only,'m','CALIPSO z_opaque Altitude'`  
@@ -84,6 +84,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude wrt to surf.-elev.'`  
 **CloudSat**  
 `'DBZE_CS',(/'cosp_scol','lev'/),'dBZe',' Radar dBZe (94 GHz) in each Subcolumn'`  
+**CloudSat - ready in development CAM branch (cosp2_cam6_1_027), awaiting release in CESM2** 
 `'CS_NOPRECIP',horiz_only,'1','CloudSat No Rain Fraction'`  
 `'CS_RAINPOSS',horiz_only,'1','Cloudsat Rain Possible Fraction'`  
 `'CS_RAINPROB',horiz_only,'1','CloudSat Rain Probable Fraction'`  
