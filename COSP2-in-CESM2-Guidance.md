@@ -84,7 +84,7 @@ Variables are listed as CAMHISTNAME,dimensions,units,long_name.
 `!'CLDZOPQ_CAL_SE',horiz_only,'m','CALIPSO z_opaque Altitude wrt to surf.-elev.'`  
 **CloudSat**  
 `'DBZE_CS',(/'cosp_scol','lev'/),'dBZe',' Radar dBZe (94 GHz) in each Subcolumn'`  
-**CloudSat - ready in development CAM branch (cosp2_cam6_1_027), awaiting release in CESM2** 
+**CloudSat - working in CAM branch (cosp2_cam6_1_027), soon released in CESM2** 
 `'CS_NOPRECIP',horiz_only,'1','CloudSat No Rain Fraction'`  
 `'CS_RAINPOSS',horiz_only,'1','Cloudsat Rain Possible Fraction'`  
 `'CS_RAINPROB',horiz_only,'1','CloudSat Rain Probable Fraction'`  
